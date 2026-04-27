@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Library (DDD_model)/Library (DDD_model).csproj" />
+  <Project Path="LibraryApplication/LibraryApplication.csproj" />
+  <Project Path="LibraryBlazorWeb/LibraryBlazorWeb.csproj" Id="626fad2d-5d9c-49bc-adfb-8da01ad873d8" />
+  <Project Path="LibraryDomain/LibraryDomain.csproj" />
+  <Project Path="LibraryInfrastructure/LibraryInfrastructure.csproj" />
+</Solution>
