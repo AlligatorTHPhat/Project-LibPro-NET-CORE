@@ -1,4 +1,8 @@
-﻿using System;
+﻿/****
+Tran Hoang Phat - 49.01.104.107
+****/
+
+using System;
 using LibraryDomain.Exceptions;
 
 namespace LibraryDomain.ValueObjects
